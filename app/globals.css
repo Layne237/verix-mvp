@@ -30,6 +30,26 @@
     --input: 115.7 11.7% 76.5%;
     --ring: 150.6 100% 20.8%; /* primary, for focus rings */
     --radius: 0.75rem; /* DESIGN.md: 12px corner radius for cards/inputs */
+
+    /* Extended DESIGN.md semantic tokens (flat tonal layering) */
+    --surface: 150 16.7% 97.6%; /* #f8faf9 */
+    --surface-container-lowest: 0 0% 100%; /* #ffffff */
+    --surface-container-low: 150 8.3% 95.3%; /* #f2f4f3 */
+    --surface-container: 150 5.6% 92.9%; /* #eceeed */
+    --surface-container-high: 160 6.4% 90.8%; /* #e6e9e8 */
+    --surface-container-highest: 150 3.4% 88.6%; /* #e1e3e2 */
+    --on-surface: 180 5.7% 10.4%; /* #191c1c */
+    --on-surface-variant: 125 8.8% 26.7%; /* #3e4a3f */
+    --outline: 120 5.2% 45.5%; /* #6e7a6e */
+    --outline-variant: 115.7 11.7% 76.5%; /* #bdcabc */
+    --primary-container: 151.3 100% 26.3%; /* #008646 */
+    --on-primary-container: 109.1 100% 97.8%; /* #f6fff4 */
+    --primary-fixed: 137.1 90.1% 76.3%; /* #8cf9ab */
+    --on-primary-fixed: 143.6 100% 6.5%; /* #00210d */
+    --secondary-container: 209.8 100% 74.3%; /* #7cbeff */
+    --on-secondary-container: 203.2 100% 24.3%; /* #004c7c */
+    --error-container: 5.9 100% 92%; /* #ffdad6 */
+    --on-error-container: 355.9 100% 28.8%; /* #93000a */
   }
 
   .dark {
@@ -52,6 +72,26 @@
     --border: 120 5.2% 45.5%; /* outline #6e7a6e */
     --input: 120 5.2% 45.5%;
     --ring: 138.3 60.7% 65.1%;
+
+    /* Dark-mode tonal counterparts from DESIGN.md */
+    --surface: 180 3.2% 18.6%; /* inverse-surface #2e3131 */
+    --surface-container-lowest: 168 4.1% 23.7%;
+    --surface-container-low: 168 4.1% 21%;
+    --surface-container: 168 4.1% 23.7%;
+    --surface-container-high: 168 4.1% 26.5%;
+    --surface-container-highest: 168 4.1% 29.2%;
+    --on-surface: 150 6.7% 94.1%; /* inverse-on-surface #eff1f0 */
+    --on-surface-variant: 115.7 11.7% 76.5%;
+    --outline: 120 5.2% 45.5%;
+    --outline-variant: 120 5.2% 38%;
+    --primary-container: 145.7 100% 16.1%; /* #005228 */
+    --on-primary-container: 137.1 90.1% 76.3%; /* #8cf9ab */
+    --primary-fixed: 143.6 100% 6.5%; /* #00210d */
+    --on-primary-fixed: 137.1 90.1% 76.3%;
+    --secondary-container: 203 100% 23.5%; /* #004a78 */
+    --on-secondary-container: 209.8 100% 74.3%; /* #7cbeff */
+    --error-container: 0 62.8% 30.6%;
+    --on-error-container: 5.9 100% 92%;
   }
 }
 

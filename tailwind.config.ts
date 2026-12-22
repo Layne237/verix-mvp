@@ -11,9 +11,10 @@ const config: Config = {
   theme: {
     container: {
       center: true,
-      padding: '2rem',
+      // DESIGN.md: 1280px max width, 16px mobile / 40px desktop margins
+      padding: { DEFAULT: '1rem', md: '1.5rem', lg: '2.5rem' },
       screens: {
-        '2xl': '1400px',
+        '2xl': '1280px',
       },
     },
     extend: {
@@ -59,6 +60,48 @@ const config: Config = {
         },
         gold: '#FFD700',
         'on-gold': '#B8860B',
+        // Extended DESIGN.md semantic tokens (see app/globals.css)
+        surface: 'hsl(var(--surface))',
+        'surface-container-lowest': 'hsl(var(--surface-container-lowest))',
+        'surface-container-low': 'hsl(var(--surface-container-low))',
+        'surface-container': 'hsl(var(--surface-container))',
+        'surface-container-high': 'hsl(var(--surface-container-high))',
+        'surface-container-highest': 'hsl(var(--surface-container-highest))',
+        'on-surface': 'hsl(var(--on-surface))',
+        'on-surface-variant': 'hsl(var(--on-surface-variant))',
+        outline: 'hsl(var(--outline))',
+        'outline-variant': 'hsl(var(--outline-variant))',
+        'primary-container': 'hsl(var(--primary-container))',
+        'on-primary-container': 'hsl(var(--on-primary-container))',
+        'primary-fixed': 'hsl(var(--primary-fixed))',
+        'on-primary-fixed': 'hsl(var(--on-primary-fixed))',
+        'secondary-container': 'hsl(var(--secondary-container))',
+        'on-secondary-container': 'hsl(var(--on-secondary-container))',
+        'error-container': 'hsl(var(--error-container))',
+        'on-error-container': 'hsl(var(--on-error-container))',
+      },
+      // Named type scale from DESIGN.md / Stitch exports
+      fontSize: {
+        'display-lg': [
+          '48px',
+          { lineHeight: '56px', fontWeight: '700', letterSpacing: '-0.02em' },
+        ],
+        'headline-lg': [
+          '32px',
+          { lineHeight: '40px', fontWeight: '600', letterSpacing: '-0.01em' },
+        ],
+        'headline-lg-mobile': [
+          '28px',
+          { lineHeight: '36px', fontWeight: '600' },
+        ],
+        'headline-md': ['24px', { lineHeight: '32px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'label-md': [
+          '14px',
+          { lineHeight: '20px', fontWeight: '600', letterSpacing: '0.05em' },
+        ],
+        'label-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
       },
       borderRadius: {
         xl: '1.5rem',

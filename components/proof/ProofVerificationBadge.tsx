@@ -14,25 +14,28 @@ interface ProofVerificationBadgeProps {
   className?: string
 }
 
+// DESIGN.md: 10% tier tint, 1px solid tier border, full-saturation tier text,
+// with a status icon for every tier.
 const badgeConfig = {
   high: {
-    label: 'Highly Verified',
-    className: 'bg-verified-high text-black',
+    label: 'Gold Verified',
+    className: 'border-verified-high bg-verified-high/10 text-on-gold',
     icon: Shield,
   },
   standard: {
     label: 'Verified',
-    className: 'bg-verified-standard text-white',
+    className:
+      'border-verified-standard/30 bg-verified-standard/10 text-verified-standard',
     icon: CheckCircle2,
   },
   partial: {
     label: 'Partially Verified',
-    className: 'bg-verified-partial text-black',
+    className: 'border-verified-partial bg-verified-partial/10 text-on-gold',
     icon: AlertTriangle,
   },
   none: {
     label: 'Unverified',
-    className: 'bg-verified-none text-white',
+    className: 'border-verified-none/30 bg-verified-none/10 text-verified-none',
     icon: XCircle,
   },
 }
