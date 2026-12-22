@@ -1,0 +1,23 @@
+node_modules/
+.next/
+dist/
+package-lock.json
+*.tsbuildinfo
+
+# Archived Vite prototype (excluded from tsconfig.json)
+src-vite-archive/
+vite.config.ts
+tsconfig.app.json
+tsconfig.node.json
+index.html
+
+# Stitch design exports (generated references, not app source)
+verix_landing_page/
+public_leaderboard/
+public_proof_page/
+sign_in/
+sign_up/
+settings/
+submit_proof_form/
+user_dashboard/
+verix_civic_verification_system/
